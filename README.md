@@ -34,14 +34,14 @@ During my internship, I worked on a portal where clients could submit service re
 <tr>
 <td width="50%" valign="top">
 <sub>03　 /　 WEB DESIGN</sub>
-<h3><a href="https://github.com/Asvika2006/Port-Folio">Personal Portfolio ↗</a></h3>
+<h3><a href="https://github.com/Asvika-avs/Port-Folio">Personal Portfolio ↗</a></h3>
 I built a website to introduce myself and bring my programming projects and creative work together.
 </td>
 <td width="50%" valign="top">
 <sub>04　 /　 SMALL BUSINESS</sub>
 <h3>Ram Crafts</h3>
 I design personalised resin pieces and showcase them online.<br><br>
-<a href="https://ram-crafts-final-mq7j.vercel.app/">Visit Ram Crafts ↗</a> · <a href="https://github.com/Asvika2006/ram-crafts">Code</a>
+<a href="https://ram-crafts-final-mq7j.vercel.app/">Visit Ram Crafts ↗</a> · <a href="https://github.com/Asvika-avs/ram-crafts">Code</a>
 </td>
 </tr>
 </table>
