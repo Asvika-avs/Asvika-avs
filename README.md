@@ -6,7 +6,7 @@
 -  01   /   ABOUT ME
 ```
 
-# வணக்கம்! I'm A. V. S. Asvika.
+# Hello! I'm A. V. S. Asvika.
 
 I study **Artificial Intelligence and Data Science** and I'm working towards becoming an **AI/ML engineer**. One question I keep coming back to is how speech AI can better understand people who switch between Tamil and English in everyday conversation.
 
@@ -68,5 +68,5 @@ I design personalised resin pieces and showcase them online.<br><br>
 
 I run **Ram Crafts**, a small business where I make custom resin clocks, gifts, jewellery and keychains. My favourite part is taking someone's idea for a gift and working out how to make it feel personal.
 
-<p align="center"><b>நன்றி ❤️ Thanks for stopping by!</b></p>
+<p align="center"><b>Thanks for stopping by! ❤️</b></p>
 
